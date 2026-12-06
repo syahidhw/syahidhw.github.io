@@ -12,20 +12,23 @@
   html, body {
     margin: 0;
     padding: 0;
-    background-color: #0d1117;
+    background-color: #010409;
     color: #e6edf3;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     font-size: 9.5pt;
     line-height: 1.5;
   }
 
-  /* Kunci lebar wrapper agar proporsi border dan margin samping selalu persis seperti kertas A4 (210mm) di semua ukuran monitor */
+  /* Kanvas halaman A4 (210mm) dengan bingkai luar tegas agar proporsi border dan margin samping 100% identik dengan PDF di semua ukuran layar */
   .page-sheet {
     width: 210mm;
-    max-width: 100%;
-    margin: 0 auto;
+    max-width: calc(100% - 24px);
+    margin: 24px auto;
     padding: 14mm 14mm;
     background-color: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.65);
   }
 
   .repo-header {
@@ -325,9 +328,17 @@
   }
 
   @media print {
+    html, body {
+      background-color: #0d1117;
+    }
     .page-sheet {
       width: 100%;
+      max-width: 100%;
+      margin: 0;
       padding: 14mm 14mm;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
     }
   }
 </style>
