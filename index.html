@@ -11,31 +11,32 @@
 
   body {
     margin: 0;
-    padding: 24px 16px;
+    padding: 14mm 14mm;
     background-color: #0d1117;
     color: #e6edf3;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    font-size: 14px;
-    line-height: 1.55;
+    font-size: 9.5pt;
+    line-height: 1.5;
   }
 
   .container {
-    max-width: 920px;
-    margin: 0 auto;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
   }
 
   .repo-header {
     background-color: #161b22;
     border: 1px solid #30363d;
     border-radius: 6px;
-    padding: 20px 24px;
-    margin-bottom: 18px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
   }
 
   .repo-breadcrumb {
-    font-size: 16px;
+    font-size: 11pt;
     color: #8b949e;
-    margin-bottom: 6px;
+    margin-bottom: 4px;
   }
 
   .repo-breadcrumb .owner {
@@ -49,38 +50,41 @@
 
   .badge-public {
     display: inline-block;
-    font-size: 12px;
+    font-size: 7.5pt;
     font-weight: 500;
     color: #8b949e;
     border: 1px solid #30363d;
     border-radius: 12px;
-    padding: 1px 10px;
-    margin-left: 8px;
+    padding: 1px 8px;
+    margin-left: 6px;
     vertical-align: middle;
   }
 
   .main-title {
-    font-size: 28px;
+    font-size: 19pt;
     font-weight: 700;
     color: #e6edf3;
-    margin: 6px 0 4px 0;
-    letter-spacing: -0.4px;
+    margin: 4px 0 2px 0;
+    letter-spacing: -0.3px;
   }
 
   .subtitle {
-    font-size: 15px;
+    font-size: 10pt;
     color: #8b949e;
-    margin: 0 0 14px 0;
+    margin: 0 0 10px 0;
   }
 
   .contact-bar {
     border-top: 1px solid #30363d;
-    padding-top: 12px;
-    font-size: 13px;
+    padding-top: 8px;
+    font-size: 8.5pt;
     color: #8b949e;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px 20px;
+  }
+
+  .contact-item {
+    display: inline-block;
+    margin-right: 14px;
+    margin-bottom: 3px;
   }
 
   .contact-label {
@@ -101,17 +105,17 @@
     border: 1px solid #30363d;
     border-radius: 6px;
     background-color: #0d1117;
-    padding: 22px 26px;
+    padding: 16px 20px;
   }
 
   .readme-tab-bar {
     background-color: #161b22;
     border-bottom: 1px solid #30363d;
-    margin: -22px -26px 20px -26px;
-    padding: 10px 20px;
+    margin: -16px -20px 14px -20px;
+    padding: 8px 16px;
     border-top-left-radius: 6px;
     border-top-right-radius: 6px;
-    font-size: 13px;
+    font-size: 8.5pt;
     font-weight: 600;
     color: #e6edf3;
   }
@@ -119,36 +123,33 @@
   .readme-tab-active {
     display: inline-block;
     border-bottom: 2px solid #f78166;
-    padding-bottom: 6px;
-    margin-bottom: -11px;
+    padding-bottom: 4px;
+    margin-bottom: -9px;
   }
 
   h2 {
-    font-size: 18px;
+    font-size: 12pt;
     font-weight: 600;
     color: #e6edf3;
     border-bottom: 1px solid #21262d;
-    padding-bottom: 7px;
-    margin: 24px 0 12px 0;
+    padding-bottom: 5px;
+    margin: 14px 0 8px 0;
   }
 
   h2:first-of-type {
-    margin-top: 4px;
+    margin-top: 2px;
   }
 
   .section-tag {
     font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-    font-size: 14px;
+    font-size: 8.5pt;
     color: #58a6ff;
-    margin-right: 6px;
+    margin-right: 4px;
   }
 
   /* Core Competencies Badges */
   .competency-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 8px 0 14px 0;
+    margin: 6px 0 10px 0;
   }
 
   .pill-badge {
@@ -156,18 +157,20 @@
     background-color: rgba(56, 139, 253, 0.15);
     color: #58a6ff;
     border: 1px solid rgba(56, 139, 253, 0.4);
-    border-radius: 14px;
-    padding: 4px 12px;
-    font-size: 13px;
+    border-radius: 12px;
+    padding: 2px 10px;
+    font-size: 8.5pt;
     font-weight: 500;
+    margin-right: 6px;
+    margin-bottom: 5px;
   }
 
   /* Skills & Certifications Table */
   table.gh-table {
     width: 100%;
     border-collapse: collapse;
-    margin: 8px 0 14px 0;
-    font-size: 13.5px;
+    margin: 6px 0 10px 0;
+    font-size: 8.8pt;
   }
 
   table.gh-table th {
@@ -175,12 +178,12 @@
     color: #e6edf3;
     font-weight: 600;
     text-align: left;
-    padding: 9px 12px;
+    padding: 6px 10px;
     border: 1px solid #30363d;
   }
 
   table.gh-table td {
-    padding: 9px 12px;
+    padding: 6px 10px;
     border: 1px solid #30363d;
     vertical-align: top;
   }
@@ -195,19 +198,15 @@
     width: 28%;
   }
 
-  .code-group {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-
   code.gh-code {
+    display: inline-block;
     font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-    font-size: 12px;
+    font-size: 8pt;
     background-color: rgba(110, 118, 129, 0.25);
     color: #e6edf3;
-    padding: 2px 7px;
+    padding: 1px 5px;
     border-radius: 4px;
+    margin: 1px 2px;
   }
 
   /* Experience & Timeline Entries */
@@ -215,62 +214,71 @@
     background-color: #161b22;
     border: 1px solid #30363d;
     border-radius: 6px;
-    padding: 14px 16px;
-    margin-bottom: 12px;
+    padding: 9px 12px;
+    margin-bottom: 8px;
   }
 
   .entry-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 6px;
+    display: table;
+    width: 100%;
+    margin-bottom: 4px;
+  }
+
+  .entry-title-cell {
+    display: table-cell;
+    vertical-align: baseline;
+  }
+
+  .entry-date-cell {
+    display: table-cell;
+    text-align: right;
+    vertical-align: baseline;
+    width: 115px;
   }
 
   .entry-company {
     font-weight: 600;
-    font-size: 15px;
+    font-size: 10pt;
     color: #58a6ff;
   }
 
   .entry-role {
     font-weight: 600;
-    font-size: 14px;
+    font-size: 9pt;
     color: #e6edf3;
   }
 
   .date-badge {
     display: inline-block;
     font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-    font-size: 12px;
+    font-size: 7.8pt;
     color: #3fb950;
     background-color: rgba(46, 160, 67, 0.15);
     border: 1px solid rgba(46, 160, 67, 0.4);
-    border-radius: 12px;
-    padding: 2px 10px;
+    border-radius: 10px;
+    padding: 1px 7px;
   }
 
   .date-badge-muted {
     display: inline-block;
     font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-    font-size: 12px;
+    font-size: 7.8pt;
     color: #8b949e;
     background-color: #21262d;
     border: 1px solid #30363d;
-    border-radius: 12px;
-    padding: 2px 10px;
+    border-radius: 10px;
+    padding: 1px 7px;
   }
 
   ul.gh-list {
-    margin: 6px 0 0 0;
-    padding-left: 20px;
+    margin: 4px 0 0 0;
+    padding-left: 18px;
     color: #c9d1d9;
-    font-size: 13.5px;
+    font-size: 8.8pt;
   }
 
   ul.gh-list li {
-    margin-bottom: 5px;
+    margin-bottom: 3px;
   }
 
   /* Education Box */
@@ -279,45 +287,43 @@
     background-color: rgba(46, 160, 67, 0.15);
     color: #3fb950;
     border: 1px solid rgba(46, 160, 67, 0.4);
-    border-radius: 6px;
-    padding: 2px 9px;
-    font-size: 12.5px;
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 8pt;
     font-weight: 600;
+    margin-left: 6px;
   }
 
   /* Publication Callout */
   .gh-callout {
-    border-left: 4px solid #58a6ff;
+    border-left: 3px solid #58a6ff;
     background-color: rgba(56, 139, 253, 0.08);
-    padding: 12px 16px;
+    padding: 8px 12px;
     border-radius: 0 6px 6px 0;
-    margin: 8px 0;
+    margin: 6px 0;
   }
 
   .gh-callout-title {
-    font-size: 13px;
+    font-size: 8.5pt;
     font-weight: 600;
     color: #58a6ff;
-    margin-bottom: 4px;
+    margin-bottom: 2px;
   }
 
   .gh-callout-text {
-    font-size: 14px;
+    font-size: 8.8pt;
     color: #e6edf3;
   }
 
   .gh-callout-meta {
-    font-size: 12.5px;
+    font-size: 8pt;
     color: #8b949e;
-    margin-top: 4px;
+    margin-top: 2px;
   }
 
   @media print {
     body {
-      padding: 0;
-    }
-    .container {
-      max-width: 100%;
+      padding: 14mm 14mm;
     }
   }
 </style>
@@ -334,10 +340,10 @@
       <h1 class="main-title">Syahid Hikmatul Wahid</h1>
       <p class="subtitle">Electrical Engineer &bull; Project Execution, Panel Production &amp; QC/FAT Specialist</p>
       <div class="contact-bar">
-        <div><span class="contact-label">Location:</span> Muka Kuning Indah 1, Block CF/2, Batam, Indonesia</div>
-        <div><span class="contact-label">Phone:</span> <a class="contact-link" href="tel:+6281328663900">+62 813-2866-3900</a></div>
-        <div><span class="contact-label">Email:</span> <a class="contact-link" href="mailto:syahidhw28@gmail.com">syahidhw28@gmail.com</a></div>
-        <div><span class="contact-label">Birth:</span> Sragen, March 28, 1997</div>
+        <span class="contact-item"><span class="contact-label">Location:</span> Muka Kuning Indah 1, Block CF/2, Batam, Indonesia</span>
+        <span class="contact-item"><span class="contact-label">Phone:</span> <a class="contact-link" href="tel:+6281328663900">+62 813-2866-3900</a></span>
+        <span class="contact-item"><span class="contact-label">Email:</span> <a class="contact-link" href="mailto:syahidhw28@gmail.com">syahidhw28@gmail.com</a></span>
+        <span class="contact-item"><span class="contact-label">Birth:</span> Sragen, March 28, 1997</span>
       </div>
     </header>
 
@@ -363,10 +369,10 @@
 
       <div class="entry-block">
         <div class="entry-header">
-          <div>
+          <div class="entry-title-cell">
             <span class="entry-company">PT. Asta Tri Power</span> &mdash; <span class="entry-role">Electrical Engineer &amp; QC / FAT Inspector</span>
           </div>
-          <div>
+          <div class="entry-date-cell">
             <span class="date-badge">Current</span>
           </div>
         </div>
@@ -381,10 +387,10 @@
 
       <div class="entry-block">
         <div class="entry-header">
-          <div>
+          <div class="entry-title-cell">
             <span class="entry-company">PT. I-Tech General Engineering</span> &mdash; <span class="entry-role">Engineering Team (PLC Programmer)</span>
           </div>
-          <div>
+          <div class="entry-date-cell">
             <span class="date-badge-muted">2022 - Previous</span>
           </div>
         </div>
@@ -399,10 +405,10 @@
       <h2><span class="section-tag">#</span> Internship</h2>
       <div class="entry-block">
         <div class="entry-header">
-          <div>
+          <div class="entry-title-cell">
             <span class="entry-company">PLTH Bayu Baru (Hybrid Power Generation)</span> &mdash; <span class="entry-role">Maintenance Electrician</span>
           </div>
-          <div>
+          <div class="entry-date-cell">
             <span class="date-badge-muted">2019</span>
           </div>
         </div>
@@ -426,47 +432,39 @@
           <tr>
             <td class="skill-cat">Control Systems &amp; Instrumentation</td>
             <td>
-              <div class="code-group">
-                <code class="gh-code">Siemens S7-1200/1500 (TIA Portal v17)</code>
-                <code class="gh-code">Omron (CX-One)</code>
-                <code class="gh-code">Schneider Electric (Machine Expert, Unity Pro XL, Zeliosoft, Twidosoft)</code>
-                <code class="gh-code">Allen-Bradley (RSLogix)</code>
-                <code class="gh-code">PLC Wiring</code>
-                <code class="gh-code">SCADA (Wonderware InTouch 10.1, Vijeo Citect 7.20, CX-Supervisor 2.1)</code>
-                <code class="gh-code">Weintek (EasyBuilder Pro)</code>
-              </div>
+              <code class="gh-code">Siemens S7-1200/1500 (TIA Portal v17)</code>
+              <code class="gh-code">Omron (CX-One)</code>
+              <code class="gh-code">Schneider Electric (Machine Expert, Unity Pro XL, Zeliosoft, Twidosoft)</code>
+              <code class="gh-code">Allen-Bradley (RSLogix)</code>
+              <code class="gh-code">PLC Wiring</code>
+              <code class="gh-code">SCADA (Wonderware InTouch 10.1, Vijeo Citect 7.20, CX-Supervisor 2.1)</code>
+              <code class="gh-code">Weintek (EasyBuilder Pro)</code>
             </td>
           </tr>
           <tr>
             <td class="skill-cat">Programming &amp; Embedded Systems</td>
             <td>
-              <div class="code-group">
-                <code class="gh-code">Microsoft Visual Studio</code>
-                <code class="gh-code">Arduino Microcontroller</code>
-                <code class="gh-code">NI LabVIEW</code>
-              </div>
+              <code class="gh-code">Microsoft Visual Studio</code>
+              <code class="gh-code">Arduino Microcontroller</code>
+              <code class="gh-code">NI LabVIEW</code>
             </td>
           </tr>
           <tr>
             <td class="skill-cat">Design &amp; Drafting</td>
             <td>
-              <div class="code-group">
-                <code class="gh-code">AutoCAD 2023</code>
-                <code class="gh-code">EPLAN Electric P8</code>
-                <code class="gh-code">Microsoft Visio</code>
-                <code class="gh-code">CorelDRAW</code>
-              </div>
+              <code class="gh-code">AutoCAD 2023</code>
+              <code class="gh-code">EPLAN Electric P8</code>
+              <code class="gh-code">Microsoft Visio</code>
+              <code class="gh-code">CorelDRAW</code>
             </td>
           </tr>
           <tr>
             <td class="skill-cat">PCB Design &amp; Laser Engraving</td>
             <td>
-              <div class="code-group">
-                <code class="gh-code">Proteus</code>
-                <code class="gh-code">EAGLE</code>
-                <code class="gh-code">RDWorks 8</code>
-                <code class="gh-code">Corel Laser</code>
-              </div>
+              <code class="gh-code">Proteus</code>
+              <code class="gh-code">EAGLE</code>
+              <code class="gh-code">RDWorks 8</code>
+              <code class="gh-code">Corel Laser</code>
             </td>
           </tr>
         </tbody>
@@ -476,14 +474,14 @@
       <h2><span class="section-tag">#</span> Educational Background</h2>
       <div class="entry-block">
         <div class="entry-header">
-          <div>
+          <div class="entry-title-cell">
             <span class="entry-company">Universitas Ahmad Dahlan Yogyakarta, Indonesia</span>
           </div>
-          <div>
+          <div class="entry-date-cell">
             <span class="edu-gpa">GPA 3.69 / 4.00</span>
           </div>
         </div>
-        <div style="font-size: 13.5px; color: #c9d1d9;">
+        <div style="font-size: 9pt; color: #c9d1d9;">
           Bachelor of Electrical Engineering &mdash; Focus Study on <strong>Industrial Automation</strong>
         </div>
       </div>
