@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syahid Hikmatul Wahid | Electrical & Industrial Automation Engineer</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-hover: #263449;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(15, 23, 42, 0.9);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      z-index: 100;
+    }
+
+    nav .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 64px;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* Hero Section */
+    header {
+      padding: 72px 0 56px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0f172a;
+    }
+
+    .btn-primary:hover {
+      background: #7dd3fc;
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+    }
+
+    /* Sections */
+    section {
+      padding: 56px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 24px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 22px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    /* Grid & Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .meta {
+      font-size: 0.85rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .card ul {
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    /* Tags */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .tag {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+    }
+
+    /* Timeline */
+    .timeline-item {
+      margin-bottom: 28px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Publication & Awards */
+    .list-clean {
+      list-style: none;
+    }
+
+    .list-clean li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .list-clean li:last-child {
+      border-bottom: none;
+    }
+
+    .list-clean strong {
+      color: var(--text);
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      h1 { font-size: 1.9rem; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <a href="#" class="logo">Syahid.HW</a>
+      <ul class="nav-links">
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#experience">Pengalaman</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#credentials">Sertifikasi & Publikasi</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header>
+    <div class="container">
+      <span class="badge">Batam, Indonesia • PLC & SCADA Engineer</span>
+      <h1>Syahid Hikmatul Wahid</h1>
+      <p class="subtitle">
+        Electrical & Industrial Automation Engineer yang berfokus pada perancangan sistem kontrol PLC, pengembangan HMI/SCADA, dokumentasi instrumentasi skid, serta commissioning di lapangan.
+      </p>
+      <div class="cta-group">
+        <a href="CV_Syahid_Hikmatul_Wahid.pdf" download class="btn btn-primary">Unduh CV (PDF)</a>
+        <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- KEAHLIAN TEKNIS -->
+    <section id="skills">
+      <h2>Kompetensi & Keahlian Teknis</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>PLC & Control Systems</h3>
+          <div class="tags">
+            <span class="tag">Siemens S7-1200/1500 (TIA Portal v17)</span>
+            <span class="tag">Schneider (Machine Expert, Unity Pro XL, Zelio, Twido)</span>
+            <span class="tag">Omron (CX-One)</span>
+            <span class="tag">Allen-Bradley (RSLogix)</span>
+            <span class="tag">PLC Panel Wiring</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>HMI, SCADA & Programming</h3>
+          <div class="tags">
+            <span class="tag">Wonderware InTouch 10.1</span>
+            <span class="tag">Vijeo Citect 7.20</span>
+            <span class="tag">CX-Supervisor 2.1</span>
+            <span class="tag">Weintek (EasyBuilder Pro)</span>
+            <span class="tag">Visual Studio + SQL Server</span>
+            <span class="tag">Arduino & NI LabVIEW</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Electrical Design & Drafting</h3>
+          <div class="tags">
+            <span class="tag">EPLAN Electric P8</span>
+            <span class="tag">AutoCAD 2023</span>
+            <span class="tag">Microsoft Visio</span>
+            <span class="tag">CorelDRAW</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>PCB & Fabrication Tools</h3>
+          <div class="tags">
+            <span class="tag">Proteus</span>
+            <span class="tag">Eagle PCB</span>
+            <span class="tag">RDWorks 8</span>
+            <span class="tag">Corel Laser</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENGALAMAN KERJA -->
+    <section id="experience">
+      <h2>Pengalaman Kerja & Magang</h2>
+      
+      <div class="card timeline-item">
+        <h3>Engineering Team — PLC Programmer</h3>
+        <span class="meta">PT. I-Tech General Engineering • 2022 – Sekarang</span>
+        <ul>
+          <li>Merancang dan memprogram sistem kontrol PLC & HMI menggunakan Siemens S7-1200/1500, Schneider Modicon M221 & M341, HMI Weintek, serta pengembangan aplikasi fullstack di Visual Studio.</li>
+          <li>Menyusun dokumen rekayasa instrumentasi meliputi Instrument Index, I/O List, Alarm Setpoint List, FAT Procedure, dan Cable Schedule untuk sistem skid.</li>
+          <li>Memberikan dukungan teknis troubleshooting sistem dan pemeliharaan langsung di lokasi (on-site maintenance).</li>
+        </ul>
+      </div>
+
+      <div class="card timeline-item">
+        <h3>Staff Marketing Officer</h3>
+        <span class="meta">PT. Jogja Media Inovasi • 2019</span>
+        <ul>
+          <li>Berpartisipasi dalam pameran inovasi dan teknologi bersama institusi serta komunitas.</li>
+          <li>Mensosialisasikan sistem pemantauan, kontrol, dan irigasi tanaman hidroponik berbasis otomasi (SIMONKORI).</li>
+          <li>Memantau performa produk otomasi yang telah terpasang pada konsumen.</li>
+        </ul>
+      </div>
+
+      <div class="card timeline-item">
+        <h3>Maintenance Electrician (Internship)</h3>
+        <span class="meta">PLTH Bayu Baru (Hybrid Power Generation) • 2019</span>
+        <ul>
+          <li>Memantau kinerja pembangkit listrik hibrida (turbin angin dan panel surya) serta menggambar ulang Single-Line Diagram (SLD) menggunakan Microsoft Visio.</li>
+          <li>Melakukan pemeliharaan dan perbaikan generator turbin angin, sistem pengereman manual turbin angin, serta panel surya.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROYEK PORTFOLI0 -->
+    <section id="projects">
+      <h2>Sorotan Proyek</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Sistem Kontrol PLC & HMI Skid Industri</h3>
+          <span class="meta">Siemens S7-1200/1500 • Modicon • Weintek</span>
+          <p style="color: var(--muted); font-size: 0.95rem;">
+            Perancangan logika kontrol, antarmuka operator HMI, serta penyusunan paket dokumen FAT dan I/O List lengkap hingga pengujian lapangan.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Automatic Wind Turbine Braking System (Fuzzy Logic)</h3>
+          <span class="meta">Riset & Publikasi • PLTH Bayu Baru</span>
+          <p style="color: var(--muted); font-size: 0.95rem;">
+            Pengembangan sistem pengereman otomatis pada turbin angin berbasis Fuzzy Logic Controller untuk menjaga keamanan operasi pada kecepatan angin tinggi.
+          </p>
+        </div>
+        <div class="card">
+          <h3>SIMONKORI — Smart Hydroponic Control</h3>
+          <span class="meta">Monitoring, Control & Irrigation</span>
+          <p style="color: var(--muted); font-size: 0.95rem;">
+            Implementasi dan pemantauan performa sistem kendali nutrisi serta irigasi otomatis pada budidaya hidroponik.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENDIDIKAN, SERTIFIKASI & PUBLIKASI -->
+    <section id="credentials">
+      <h2>Pendidikan, Sertifikasi & Publikasi</h2>
+      <div class="card" style="margin-bottom: 20px;">
+        <h3>S1 Teknik Elektro (Konsentrasi Otomasi Industri)</h3>
+        <span class="meta">Universitas Ahmad Dahlan, Yogyakarta • IPK 3.69 / 4.00</span>
+      </div>
+
+      <ul class="list-clean">
+        <li><strong>Sertifikasi BNSP:</strong> Certificate of PLC (Industrial Automation) — Universitas Ahmad Dahlan</li>
+        <li><strong>Sertifikasi SCADA & HMI (ICS):</strong> HMI SCADA / Visual Studio + SQL Server, SCADA Wonderware, dan SCADA Allen-Bradley</li>
+        <li><strong>Pelatihan Teknis:</strong> Electrical & Instrumentation Batch-23 (Global Pro International, Batam, 2023) & Electrical Drive Systems Simulation using MATLAB/Simulink (ESPERG, 2022)</li>
+        <li><strong>Publikasi Ilmiah (2022):</strong> <em>"An Automatic Wind Turbine Braking System on PLTH Bayu Baru through a Fuzzy Logic Controller"</em> — Jurnal Nasional Teknik Elektro</li>
+        <li><strong>Prestasi Karya Tulis Ilmiah Nasional:</strong> Juara 1 (Mataram, 2017), Juara 3 (Makassar, 2019), dan Best Concept (Aceh, 2019)</li>
+      </ul>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="contact" style="border-bottom: none;">
+      <h2>Kontak</h2>
+      <div class="card">
+        <p style="color: var(--muted); margin-bottom: 16px;">
+          Terbuka untuk diskusi proyek otomasi industri, pemrograman PLC/SCADA, maupun kolaborasi rekayasa elektrikal.
+        </p>
+        <ul class="list-clean">
+          <li><strong>Email:</strong> <a href="mailto:syahidhw28@gmail.com" style="color: var(--accent); text-decoration: none;">syahidhw28@gmail.com</a></li>
+          <li><strong>Telepon / WhatsApp:</strong> <a href="https://wa.me/6281328663900" style="color: var(--accent); text-decoration: none;">+62 813-2866-3900</a></li>
+          <li><strong>Lokasi:</strong> Batam, Kepulauan Riau, Indonesia</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Syahid Hikmatul Wahid. Dibangun dengan GitHub Pages.
+    </div>
+  </footer>
+
+</body>
+</html>
