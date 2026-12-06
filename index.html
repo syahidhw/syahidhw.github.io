@@ -9,9 +9,9 @@
     box-sizing: border-box;
   }
 
-  body {
+  html, body {
     margin: 0;
-    padding: 14mm 14mm;
+    padding: 0;
     background-color: #0d1117;
     color: #e6edf3;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -19,10 +19,13 @@
     line-height: 1.5;
   }
 
-  .container {
-    width: 100%;
+  /* Kunci lebar wrapper agar proporsi border dan margin samping selalu persis seperti kertas A4 (210mm) di semua ukuran monitor */
+  .page-sheet {
+    width: 210mm;
     max-width: 100%;
-    margin: 0;
+    margin: 0 auto;
+    padding: 14mm 14mm;
+    background-color: #0d1117;
   }
 
   .repo-header {
@@ -322,14 +325,15 @@
   }
 
   @media print {
-    body {
+    .page-sheet {
+      width: 100%;
       padding: 14mm 14mm;
     }
   }
 </style>
 </head>
 <body>
-  <div class="container">
+  <div class="page-sheet">
 
     <!-- GitHub Repository Header Card -->
     <header class="repo-header">
