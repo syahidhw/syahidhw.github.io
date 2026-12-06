@@ -107,6 +107,16 @@
     text-decoration: underline;
   }
 
+  .flag-id {
+    display: inline-block;
+    width: 14px;
+    height: 10px;
+    vertical-align: -1px;
+    margin-left: 4px;
+    border: 1px solid #30363d;
+    border-radius: 1px;
+  }
+
   .readme-box {
     border: 1px solid #30363d;
     border-radius: 6px;
@@ -258,4 +268,328 @@
     display: inline-block;
     font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
     font-size: 7.8pt;
-    color: #3fb9
+    color: #3fb950;
+    background-color: rgba(46, 160, 67, 0.15);
+    border: 1px solid rgba(46, 160, 67, 0.4);
+    border-radius: 10px;
+    padding: 1px 7px;
+  }
+
+  .date-badge-muted {
+    display: inline-block;
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 7.8pt;
+    color: #8b949e;
+    background-color: #21262d;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    padding: 1px 7px;
+  }
+
+  ul.gh-list {
+    margin: 4px 0 0 0;
+    padding-left: 18px;
+    color: #c9d1d9;
+    font-size: 8.8pt;
+  }
+
+  ul.gh-list li {
+    margin-bottom: 3px;
+  }
+
+  /* Education Box */
+  .edu-gpa {
+    display: inline-block;
+    background-color: rgba(46, 160, 67, 0.15);
+    color: #3fb950;
+    border: 1px solid rgba(46, 160, 67, 0.4);
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 8pt;
+    font-weight: 600;
+    margin-left: 6px;
+  }
+
+  /* Publication Callout */
+  .gh-callout {
+    border-left: 3px solid #58a6ff;
+    background-color: rgba(56, 139, 253, 0.08);
+    padding: 8px 12px;
+    border-radius: 0 6px 6px 0;
+    margin: 6px 0;
+  }
+
+  .gh-callout-title {
+    font-size: 8.5pt;
+    font-weight: 600;
+    color: #58a6ff;
+    margin-bottom: 2px;
+  }
+
+  .gh-callout-text {
+    font-size: 8.8pt;
+    color: #e6edf3;
+  }
+
+  .gh-callout-meta {
+    font-size: 8pt;
+    color: #8b949e;
+    margin-top: 2px;
+  }
+
+  .page-footer {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px solid #30363d;
+    text-align: center;
+    font-size: 8.5pt;
+    color: #8b949e;
+  }
+
+  @media print {
+    html, body {
+      background-color: #0d1117;
+    }
+    .page-sheet {
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+      padding: 14mm 14mm;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="page-sheet">
+
+    <!-- GitHub Repository Header Card -->
+    <header class="repo-header">
+      <div class="repo-breadcrumb">
+        <span class="owner">syahidhw</span> / <span class="repo-name">curriculum-vitae</span>
+        <span class="badge-public">Public</span>
+      </div>
+      <h1 class="main-title">Syahid Hikmatul Wahid</h1>
+      <p class="subtitle">Electrical Engineer &bull; Project Execution, Panel Production &amp; QC/FAT Specialist</p>
+      <div class="contact-bar">
+        <span class="contact-item"><span class="contact-label">Location:</span> Indonesia <svg class="flag-id" viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg" aria-label="Indonesia Flag"><rect width="3" height="1" y="0" fill="#ce1126"/><rect width="3" height="1" y="1" fill="#ffffff"/></svg></span>
+        <span class="contact-item"><span class="contact-label">Email:</span> <a class="contact-link" href="mailto:syahidhw28@gmail.com">syahidhw28@gmail.com</a></span>
+        <span class="contact-item"><span class="contact-label">GitHub:</span> <a class="contact-link" href="https://github.com/syahidhw" target="_blank" rel="noopener noreferrer">https://github.com/syahidhw</a></span>
+      </div>
+    </header>
+
+    <!-- README.md Container -->
+    <main class="readme-box">
+      <div class="readme-tab-bar">
+        <span class="readme-tab-active">README.md</span>
+      </div>
+
+      <!-- Core Competence -->
+      <h2><span class="section-tag">#</span> Core Competence</h2>
+      <div class="competency-list">
+        <span class="pill-badge">Electrical Project Execution &amp; Coordination</span>
+        <span class="pill-badge">Electrical Panel Production</span>
+        <span class="pill-badge">Quality Control (QC) &amp; FAT Inspection</span>
+        <span class="pill-badge">Testing &amp; Commissioning (T&amp;C)</span>
+        <span class="pill-badge">PLC Programming &amp; SCADA Design</span>
+        <span class="pill-badge">Instrumentation</span>
+      </div>
+
+      <!-- Working History -->
+      <h2><span class="section-tag">#</span> Working History</h2>
+
+      <div class="entry-block">
+        <div class="entry-header">
+          <div class="entry-title-cell">
+            <span class="entry-company">PT. Asta Tri Power</span> &mdash; <span class="entry-role">Electrical Engineer &amp; QC / FAT Inspector</span>
+          </div>
+          <div class="entry-date-cell">
+            <span class="date-badge">Current</span>
+          </div>
+        </div>
+        <ul class="gh-list">
+          <li>Ensure all electrical and automation projects are executed strictly according to project schedules and planning.</li>
+          <li>Coordinate cross-functional teams, material procurement/allocation, and on-site project execution.</li>
+          <li>Manage and oversee electrical panel production workflows until systems pass Quality Control (QC) standards.</li>
+          <li>Serve as Quality Control (QC) lead for Factory Acceptance Testing (FAT) of panels and automation systems.</li>
+          <li>Lead and supervise Testing &amp; Commissioning (T&amp;C) stages through final working report documentation and client handover.</li>
+        </ul>
+      </div>
+
+      <div class="entry-block">
+        <div class="entry-header">
+          <div class="entry-title-cell">
+            <span class="entry-company">PT. I-Tech General Engineering</span> &mdash; <span class="entry-role">Engineering Team (PLC Programmer)</span>
+          </div>
+          <div class="entry-date-cell">
+            <span class="date-badge-muted">2022 - Previous</span>
+          </div>
+        </div>
+        <ul class="gh-list">
+          <li>Design and programming of PLC and HMI control systems using Siemens PLC (S7-1200/1500), Schneider Modicon (M221 &amp; M341), HMI Weintek, and fullstack development in Visual Studio.</li>
+          <li>Assist in the preparation of instrumentation documents such as Instrument Index, IO List, Alarm Setpoint List, FAT Procedure, and Cable Schedule for skid.</li>
+          <li>Provide technical support for system troubleshooting and on-site maintenance.</li>
+        </ul>
+      </div>
+
+      <!-- Internship -->
+      <h2><span class="section-tag">#</span> Internship</h2>
+      <div class="entry-block">
+        <div class="entry-header">
+          <div class="entry-title-cell">
+            <span class="entry-company">PLTH Bayu Baru (Hybrid Power Generation)</span> &mdash; <span class="entry-role">Maintenance Electrician</span>
+          </div>
+          <div class="entry-date-cell">
+            <span class="date-badge-muted">2019</span>
+          </div>
+        </div>
+        <ul class="gh-list">
+          <li>Monitor the performance of hybrid power plants (wind turbines and solar panels).</li>
+          <li>Carry out maintenance and repair of wind turbine generators and manual braking systems.</li>
+          <li>Perform solar panel maintenance and redraw single-line diagrams of hybrid power plants using Microsoft Visio.</li>
+        </ul>
+      </div>
+
+      <!-- Technical Skills -->
+      <h2><span class="section-tag">#</span> Technical Skills</h2>
+      <table class="gh-table">
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Tools, Platforms &amp; Technologies</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="skill-cat">Control Systems &amp; Instrumentation</td>
+            <td>
+              <code class="gh-code">Siemens S7-1200/1500 (TIA Portal v17)</code>
+              <code class="gh-code">Omron (CX-One)</code>
+              <code class="gh-code">Schneider Electric (Machine Expert, Unity Pro XL, Zeliosoft, Twidosoft)</code>
+              <code class="gh-code">Allen-Bradley (RSLogix)</code>
+              <code class="gh-code">PLC Wiring</code>
+              <code class="gh-code">SCADA (Wonderware InTouch 10.1, Vijeo Citect 7.20, CX-Supervisor 2.1)</code>
+              <code class="gh-code">Weintek (EasyBuilder Pro)</code>
+            </td>
+          </tr>
+          <tr>
+            <td class="skill-cat">Programming &amp; Embedded Systems</td>
+            <td>
+              <code class="gh-code">Microsoft Visual Studio</code>
+              <code class="gh-code">Arduino Microcontroller</code>
+              <code class="gh-code">NI LabVIEW</code>
+            </td>
+          </tr>
+          <tr>
+            <td class="skill-cat">Design &amp; Drafting</td>
+            <td>
+              <code class="gh-code">AutoCAD 2023</code>
+              <code class="gh-code">EPLAN Electric P8</code>
+              <code class="gh-code">Microsoft Visio</code>
+              <code class="gh-code">CorelDRAW</code>
+            </td>
+          </tr>
+          <tr>
+            <td class="skill-cat">PCB Design &amp; Laser Engraving</td>
+            <td>
+              <code class="gh-code">Proteus</code>
+              <code class="gh-code">EAGLE</code>
+              <code class="gh-code">RDWorks 8</code>
+              <code class="gh-code">Corel Laser</code>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Educational Background -->
+      <h2><span class="section-tag">#</span> Educational Background</h2>
+      <div class="entry-block">
+        <div class="entry-header">
+          <div class="entry-title-cell">
+            <span class="entry-company">Universitas Ahmad Dahlan Yogyakarta, Indonesia</span>
+          </div>
+          <div class="entry-date-cell">
+            <span class="edu-gpa">GPA 3.69 / 4.00</span>
+          </div>
+        </div>
+        <div style="font-size: 9pt; color: #c9d1d9;">
+          Bachelor of Electrical Engineering &mdash; Focus Study on <strong>Industrial Automation</strong>
+        </div>
+      </div>
+
+      <!-- Certificate & Training -->
+      <h2><span class="section-tag">#</span> Certifications &amp; Training</h2>
+      <table class="gh-table">
+        <thead>
+          <tr>
+            <th style="width: 12%;">Year</th>
+            <th>Certification / Training Program</th>
+            <th style="width: 34%;">Organizer</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="date-badge">2025</span></td>
+            <td>Sertifikasi Kompetensi Tenaga Teknik Ketenagalistrikan (SKTTK) Level 6 &mdash; Instalasi Pemanfaatan Tenaga Listrik (IPTL) Tegangan Menengah (TM) &amp; Tegangan Rendah (TR)</td>
+            <td>Kementerian ESDM</td>
+          </tr>
+          <tr>
+            <td><span class="date-badge-muted">2023</span></td>
+            <td>Certificate &amp; Offline Training on "Electrical &amp; Instrumentation (E&amp;I)"</td>
+            <td>Global Pro International, Batam</td>
+          </tr>
+          <tr>
+            <td><span class="date-badge-muted">2023</span></td>
+            <td>Online Training &amp; Certificate of SCADA Allen-Bradley</td>
+            <td>ICS (Instrument Control System)</td>
+          </tr>
+          <tr>
+            <td><span class="date-badge-muted">2023</span></td>
+            <td>Online Training &amp; Certificate of SCADA Wonderware</td>
+            <td>ICS (Instrument Control System)</td>
+          </tr>
+          <tr>
+            <td><span class="date-badge-muted">2022</span></td>
+            <td>Online Training &amp; Certificate of HMI SCADA / Visual Studio + SQL Server</td>
+            <td>ICS (Instrument Control System)</td>
+          </tr>
+          <tr>
+            <td><span class="date-badge-muted">2022</span></td>
+            <td>Electrical Drive Systems Simulation using MATLAB/Simulink</td>
+            <td>World Class Professor Program - ESPERG</td>
+          </tr>
+          <tr>
+            <td><span class="date-badge-muted">2020</span></td>
+            <td>Certificate of PLC (Industrial Automation) BNSP</td>
+            <td>Universitas Ahmad Dahlan Yogyakarta</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Organization & Achievements -->
+      <h2><span class="section-tag">#</span> Achievements &amp; Competitions</h2>
+      <ul class="gh-list">
+        <li><strong>2019</strong> &mdash; Best Concept, National Student Scientific Writing Competition (Aceh)</li>
+        <li><strong>2019</strong> &mdash; 3rd Winner, National Level Student Scientific Writing Contest (Makassar)</li>
+        <li><strong>2017</strong> &mdash; 1st Winner, National Level Student Scientific Writing Contest (Mataram)</li>
+      </ul>
+
+      <!-- Publication -->
+      <h2><span class="section-tag">#</span> Publication</h2>
+      <div class="gh-callout">
+        <div class="gh-callout-title">Journal Article &bull; March 2022</div>
+        <div class="gh-callout-text">"An Automatic Wind Turbine Braking System on PLTH Bayu Baru through a Fuzzy Logic Controller"</div>
+        <div class="gh-callout-meta">Published in <em>Jurnal Nasional Teknik Elektro</em></div>
+      </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+      Syhd with AI 2026
+    </footer>
+  </div>
+</body>
+</html>
